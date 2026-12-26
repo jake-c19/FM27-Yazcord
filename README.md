@@ -1,0 +1,104 @@
+# Yazcord for Football Manager 27
+
+A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plugins. There are two editions with the same content: one for 1440p and one for 1080p.
+
+### [⬇ Download the latest version](https://github.com/jake-c19/FM27-Yazcord/releases/latest)
+
+| Your monitor | Download |
+| --- | --- |
+| 2560x1440 | `Yazcord-1440p.zip` |
+| 1920x1080 | `Yazcord-1080p.zip` |
+
+You only need one zip. The small `.json` files on the download page are for the installer, so you can ignore them.
+
+## What you need
+
+- Football Manager 27 on Windows, through Steam
+- [BepInEx 6](https://builds.bepinex.dev/projects/bepinex_be) (the Unity IL2CPP version for Windows x64), already in your FM folder. The plugins need it, and it isn't included here.
+
+Each release is made for one FM build, which is listed in its release notes. If FM has updated since, the installer stops before replacing any skin files, so wait for the next Yazcord release.
+
+## Install
+
+1. Close FM.
+2. Download the zip for your monitor and unzip the whole folder. Don't run the installer from inside the zip.
+3. Start `Yazcord Installer.exe`. It finds your FM folders, and you can change them at the top.
+4. Pick a theme to start with, untick anything you don't want, and click **Install update**.
+5. Start FM.
+
+**"Windows protected your PC"?** The installer isn't signed, so Windows may show this the first time. Click **More info**, then **Run anyway**.
+
+## Update
+
+FM's main menu tells you when a new version is out.
+
+1. Close FM and open `Yazcord Installer.exe`.
+2. Click **Download update**.
+3. In the new installer that opens, click **Install update**.
+
+## Undo
+
+The installer backs up your old files before it changes anything. To go back, open it and click **Undo last install**.
+
+## What's in it
+
+**Rebuilt pages**
+- **Club overview:** facts, kits, facilities, people, honours and records on one page, with a timeline of past seasons. Hover over a season to see how far the club got in each cup.
+- **Recruitment:** scout reports, shortlists, agent offers, budgets and contracts on one page
+- **Scouting Knowledge:** a full-page world map of what your club knows, with your scouts beside it
+- **Training:** calendar, training ratings, mentoring and individual training together
+- **Match page between highlights:** a side for each team, plus your shot map, momentum and xG
+- **Also rebuilt:** finances, club profile, manager profile, transfer offers and club coefficients
+
+**Players and scouting**
+- Scatter graphs, similar players, development and league percentiles
+- A value score that compares what a player offers with their price
+- Injury history, and both of a player's roles marked on their attributes
+- Extra scouting search and shortlist tools
+
+**Tools**
+- **Loan Manager:** send lots of players out on loan at once, with a suggested club for each. It needs FM's in-game editor. Loans go through straight away, so save first.
+- **Focus Throttle:** FM uses less of your PC when it's idle, processing or in the background. Matches always run at full speed.
+- **Theme and font switchers:** change the look without leaving the game
+
+`START HERE.txt` in the download has the full list, including how to turn features off.
+
+## Shortcuts
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl+Shift+T` | Choose a theme |
+| `Ctrl+Shift+Left` / `Right` | Previous / next theme |
+| `Ctrl+Shift+F` | Choose a font |
+| `Ctrl+Shift+L` | Open the Loan Manager |
+| `Ctrl+Shift+H` | Smooth loading on / off |
+| `Ctrl+Shift+I` | Idle frame rate limit on / off |
+| `Ctrl+.` / `Ctrl+,` | Bigger / smaller match scoreboard * |
+| `Ctrl+/` | Scoreboard size and position * |
+
+\* Only with the separate FM Scoreboards plugin, which isn't included.
+
+## Themes
+
+Amethyst, Black and White, Champagne, Crimson Derby, Dark, Forest Green, Frostbite, Graphite, Hornet, Indigo Dusk, Midnight, Midnight Navy, Original, Oxblood Steel, Petrol, Rocknrolla, Rose Gold, Royal, Warm Copper
+
+## Good to know
+
+- Badges, trophies and stadium pictures come from your own graphics packs, if you have them.
+- When FM starts, Yazcord reads one small file from this page to see if there's a new version. It sends nothing about you or your PC. To turn it off, set `Notice = false` under `[Updates]` in `BepInEx\config\yazcord.extras.cfg`.
+
+## Something wrong?
+
+[Open an issue](https://github.com/jake-c19/FM27-Yazcord/issues) with:
+- your edition and version (the first line of `START HERE.txt`)
+- what you were doing when it happened
+- a screenshot
+- `BepInEx\LogOutput.log` from your FM folder, if FM crashed. Copy it before you start FM again, as it gets replaced. It can include folder paths with your Windows user name, so check it first.
+
+## Credits
+
+- Plugins run on [BepInEx](https://github.com/BepInEx/BepInEx).
+- Fonts are under the SIL Open Font License. Each one's licence is in the download.
+- Map outlines are from [Natural Earth](https://www.naturalearthdata.com/).
+
+Yazcord is a fan-made project. It isn't made or endorsed by Sports Interactive or SEGA.
