@@ -11,6 +11,8 @@ A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plu
 
 You only need one zip. Ignore the `-update` zips and the small `.json` files on the download page: the installer uses those by itself.
 
+**Pictures and comments:** see the [Yazcord page on sortitoutsi](https://sortitoutsi.net/content/82505/yazcord-fm27-skin).
+
 ## What you need
 
 - Football Manager 27 on Windows, through Steam
