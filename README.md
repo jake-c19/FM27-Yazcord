@@ -44,6 +44,12 @@ The installer backs up your old files before it changes anything. To go back, op
 
 ## What's in it
 
+**Data Hub**
+- **Overview:** pick the tiles you want to see
+- **Matches, League and Seasons:** your team's numbers per match, against the rest of the league, and season by season
+- **Squad Lab:** every player's skills against players of the same position in your league, with attribute changes and a comparison of two players
+- FM's own hub pages are still there, in the same bar
+
 **Rebuilt pages**
 - **Club overview:** facts, kits, facilities, people, honours and records on one page, with a timeline of past seasons. Hover over a season to see how far the club got in each cup.
 - **Recruitment:** scout reports, shortlists, agent offers, budgets and contracts on one page
@@ -82,7 +88,7 @@ The installer backs up your old files before it changes anything. To go back, op
 
 ## Themes
 
-Amethyst, Black and White, Champagne, Crimson Derby, Dark, Forest Green, Frostbite, Graphite, Hornet, Indigo Dusk, Midnight, Midnight Navy, Original, Oxblood Steel, Petrol, Rocknrolla, Rose Gold, Royal, Warm Copper
+Amethyst, Black and White, Champagne, Crimson Derby, Ember, Floodlight, Forest Green, Glacier Mint, Gunmetal, Harbour, Indigo Dusk, Midnight Navy, Mulberry, Original, Oxblood Steel, Pine and Gold, Rose Gold, Terrace Lime, Warm Copper
 
 ## Good to know
 
@@ -98,6 +104,16 @@ Amethyst, Black and White, Champagne, Crimson Derby, Dark, Forest Green, Frostbi
 - `BepInEx\LogOutput.log` from your FM folder, if FM crashed. Copy it before you start FM again, as it gets replaced. It can include folder paths with your Windows user name, so check it first.
 
 ## Credits
+
+Yazcord's pages and plugins are our own work, but these people inspired parts of it. Thank you to:
+
+- **WorkTheSpace:** the ideas behind the scatter graph, percentile grid, position pizza charts, snapshots and data panel, the finances, manager, cup and tactic pages, and smooth loading
+- **Jonukas:** the idea behind faster player profiles
+- **RocknRolla:** whose skin was an early starting point for Yazcord. None of it is in the current version.
+- **MustermannFM:** the publicly available benchmark figures ("What Good Looks Like")
+- **MrTini:** the matchday positions, adapted from their script
+
+Also used:
 
 - Plugins run on [BepInEx](https://github.com/BepInEx/BepInEx).
 - Fonts are under the SIL Open Font License. Each one's licence is in the download.
