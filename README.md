@@ -9,7 +9,7 @@ A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plu
 | 2560x1440 | `Yazcord-1440p.zip` |
 | 1920x1080 | `Yazcord-1080p.zip` |
 
-You only need one zip. The small `.json` files on the download page are for the installer, so you can ignore them.
+You only need one zip. Ignore the `-update` zips and the small `.json` files on the download page: the installer uses those by itself.
 
 ## What you need
 
