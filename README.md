@@ -56,7 +56,8 @@ The installer backs up your old files before it changes anything. To go back, op
 - **Scouting Knowledge:** a full-page world map of what your club knows, with your scouts beside it
 - **Training:** calendar, training ratings, mentoring and individual training together
 - **Match page between highlights:** a side for each team, plus your shot map, momentum and xG
-- **Also rebuilt:** finances, club profile, manager profile, transfer offers and club coefficients
+- **Match graphics:** competitions without licensed graphics in FM get their own scoreboard, line-ups with player faces, league table and pop-ups, in the competition's colours
+- **Also rebuilt:** loading screens, finances, club profile, manager profile, transfer offers and club coefficients
 
 **Players and scouting**
 - Scatter graphs, similar players, development and league percentiles
@@ -67,7 +68,9 @@ The installer backs up your old files before it changes anything. To go back, op
 **Tools**
 - **Loan Manager:** send lots of players out on loan at once, with a suggested club for each. It needs FM's in-game editor. Loans go through straight away, so save first.
 - **Focus Throttle:** FM uses less of your PC when it's idle, processing or in the background. Matches always run at full speed.
-- **Theme and font switchers:** change the look without leaving the game
+- **Theme and font switchers:** change the look without leaving the game, with the shortcuts below or in FM's Preferences > Yazcord
+- **Scoreboard position and size:** move or resize Yazcord's scoreboard and the shouts bar during a match
+- **Short club names:** type your own for Yazcord's scoreboards in `Yazcord Short Names.txt`, in `BepInEx\plugins\Yazcord.Skin`
 
 `START HERE.txt` in the download has the full list, including how to turn features off.
 
@@ -79,12 +82,10 @@ The installer backs up your old files before it changes anything. To go back, op
 | `Ctrl+Shift+Left` / `Right` | Previous / next theme |
 | `Ctrl+Shift+F` | Choose a font |
 | `Ctrl+Shift+L` | Open the Loan Manager |
-| `Ctrl+Shift+H` | Smooth loading on / off |
-| `Ctrl+Shift+I` | Idle frame rate limit on / off |
-| `Ctrl+.` / `Ctrl+,` | Bigger / smaller match scoreboard * |
-| `Ctrl+/` | Scoreboard size and position * |
+| `Ctrl+.` / `Ctrl+,` | Bigger / smaller match scoreboard |
+| `Ctrl+/` | Scoreboard size and position |
 
-\* Only with the separate FM Scoreboards plugin, which isn't included.
+The scoreboard shortcuts work during a match, on Yazcord's own scoreboards.
 
 ## Themes
 
@@ -112,6 +113,7 @@ Yazcord's pages and plugins are our own work, but these people inspired parts of
 - **RocknRolla:** whose skin was an early starting point for Yazcord. None of it is in the current version.
 - **MustermannFM:** the publicly available benchmark figures ("What Good Looks Like")
 - **MrTini:** the matchday positions, adapted from their script
+- **FM Scoreboards:** the idea of a file with your own short club names
 
 Also used:
 
