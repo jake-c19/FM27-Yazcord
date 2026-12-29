@@ -13,6 +13,8 @@ You only need one zip. Ignore the `-update` zips and the small `.json` files on 
 
 **Pictures and comments:** see the [Yazcord page on sortitoutsi](https://sortitoutsi.net/content/82505/yazcord-fm27-skin).
 
+**Follow or get in touch:** [@J4K3AFC on X](https://x.com/J4K3AFC).
+
 ## What you need
 
 - Football Manager 27 on Windows, through Steam
@@ -103,6 +105,12 @@ Amethyst, Black and White, Champagne, Crimson Derby, Ember, Floodlight, Forest G
 - what you were doing when it happened
 - a screenshot
 - `BepInEx\LogOutput.log` from your FM folder, if FM crashed. Copy it before you start FM again, as it gets replaced. It can include folder paths with your Windows user name, so check it first.
+
+## Using Yazcord's work
+
+Yazcord's own layouts, plugins and artwork are © 2026 Yazcord. Enjoy them in your own game and change them for yourself as you like. Please don't put them in another skin or download, or upload them anywhere else, without asking first: send a message to [@J4K3AFC on X](https://x.com/J4K3AFC).
+
+This doesn't cover other people's work: FM's own files, the fonts, the map outlines and BepInEx.
 
 ## Credits
 
