@@ -58,7 +58,9 @@ The installer backs up your old files before it changes anything. To go back, op
 - **Scouting Knowledge:** a full-page world map of what your club knows, with your scouts beside it
 - **Training:** calendar, training ratings, mentoring and individual training together
 - **Match page between highlights:** a side for each team, plus your shot map, momentum and xG
-- **Match graphics:** competitions without licensed graphics in FM get their own scoreboard, line-ups with player faces, league table and pop-ups, in the competition's colours
+- **Fixtures page:** every competition's matches in tall rows with the stadium, scorers, xG and attendance, on FM's own artwork or ribbons in the competition's colours
+- **News stories:** an easier to read pop-up with more stories beside it
+- **Match graphics:** competitions without licensed graphics in FM get their own scoreboard, line-ups with player faces, league table, pop-ups and a strip for penalty shoot-outs, in the competition's colours
 - **Also rebuilt:** loading screens, finances, club profile, manager profile, transfer offers and club coefficients
 
 **Players and scouting**
@@ -66,9 +68,13 @@ The installer backs up your old files before it changes anything. To go back, op
 - A value score that compares what a player offers with their price
 - Injury history, and both of a player's roles marked on their attributes
 - Extra scouting search and shortlist tools
+- Roles for positions a player can't play yet, with the attributes they need
 
 **Tools**
 - **Loan Manager:** send lots of players out on loan at once, with a suggested club for each. It needs FM's in-game editor. Loans go through straight away, so save first.
+- **Music player:** the song from Spotify, Apple Music or another music app on your PC, on the top bar while it plays. It needs no login, and you can turn it off in Preferences > Yazcord.
+- **Your own top bar:** right-click it to move the music player, next match and holiday buttons, or take them off
+- **Quicker main pages:** the Portal, Squad, Tactics, Recruitment and Training pages stay ready after you leave them. It uses a little more memory.
 - **Focus Throttle:** FM uses less of your PC when it's idle, processing or in the background. Matches always run at full speed.
 - **Theme and font switchers:** change the look without leaving the game, with the shortcuts below or in FM's Preferences > Yazcord
 - **Scoreboard position and size:** move or resize Yazcord's scoreboard and the shouts bar during a match
