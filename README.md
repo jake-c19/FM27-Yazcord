@@ -1,15 +1,10 @@
 # Yazcord for Football Manager 27
 
-A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plugins. There are two editions with the same content: one for 1440p and one for 1080p.
+A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plugins. One download works for both 1440p and 1080p screens.
 
 ### [⬇ Download the latest version](https://github.com/jake-c19/FM27-Yazcord/releases/latest)
 
-| Your monitor | Download |
-| --- | --- |
-| 2560x1440 | `Yazcord-1440p.zip` |
-| 1920x1080 | `Yazcord-1080p.zip` |
-
-You only need one zip. Ignore the `-update` zips and the small `.json` files on the download page: the installer uses those by itself.
+Download `Yazcord.zip`. The installer picks the version for your screen, 1440p or 1080p, and you can change it there. Ignore `Yazcord-update.zip` and the small `.json` files: the installer uses those by itself.
 
 **Pictures and comments:** see the [Yazcord page on sortitoutsi](https://sortitoutsi.net/content/82505/yazcord-fm27-skin).
 
@@ -25,7 +20,7 @@ Each release is made for one FM build, which is listed in its release notes. If 
 ## Install
 
 1. Close FM.
-2. Download the zip for your monitor and unzip the whole folder. Don't run the installer from inside the zip.
+2. Download `Yazcord.zip` and unzip the whole folder. Don't run the installer from inside the zip.
 3. Start `Yazcord Installer.exe`. It finds your FM folders, and you can change them at the top.
 4. Pick a theme to start with, untick anything you don't want, and click **Install update**.
 5. Start FM.
@@ -107,7 +102,7 @@ Amethyst, Black and White, Champagne, Crimson Derby, Ember, Floodlight, Forest G
 ## Something wrong?
 
 [Open an issue](https://github.com/jake-c19/FM27-Yazcord/issues) with:
-- your edition and version (the first line of `START HERE.txt`)
+- your version and screen size (Preferences > Yazcord > Copy Details)
 - what you were doing when it happened
 - a screenshot
 - `BepInEx\LogOutput.log` from your FM folder, if FM crashed. Copy it before you start FM again, as it gets replaced. It can include folder paths with your Windows user name, so check it first.
@@ -134,5 +129,6 @@ Also used:
 - Plugins run on [BepInEx](https://github.com/BepInEx/BepInEx).
 - Fonts are under the SIL Open Font License. Each one's licence is in the download.
 - Map outlines are from [Natural Earth](https://www.naturalearthdata.com/).
+- The optional nation flags are from [country-flags](https://github.com/hampusborgos/country-flags) and Wikimedia Commons. `CREDITS.txt` beside the flags names the makers.
 
 Yazcord is a fan-made project. It isn't made or endorsed by Sports Interactive or SEGA.
