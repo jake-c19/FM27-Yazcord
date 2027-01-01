@@ -4,13 +4,13 @@ A full skin for FM27 with rebuilt pages, 22 colour themes and its own set of plu
 
 ### [⬇ Download the latest version](https://github.com/jake-c19/FM27-Yazcord/releases/latest)
 
-☕ **Support Yazcord:** it's free and always will be. If you enjoy it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/j4k3afc).
-
 Download `Yazcord.zip`. The installer picks the version for your screen, 1440p or 1080p, and you can change it there. Ignore `Yazcord-update.zip` and the small `.json` files: the installer uses those by itself.
 
 **Pictures and comments:** see the [Yazcord page on sortitoutsi](https://sortitoutsi.net/content/82505/yazcord-fm27-skin).
 
 **Follow or get in touch:** [@J4K3AFC on X](https://x.com/J4K3AFC).
+
+☕ **Support Yazcord:** it's free and always will be. If you enjoy it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/j4k3afc).
 
 ## What you need
 
