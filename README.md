@@ -1,6 +1,6 @@
 # Yazcord for Football Manager 27
 
-A full skin for FM27 with rebuilt pages, 19 colour themes and its own set of plugins. One download works for both 1440p and 1080p screens.
+A full skin for FM27 with rebuilt pages, 22 colour themes and its own set of plugins. One download works for both 1440p and 1080p screens.
 
 ### [⬇ Download the latest version](https://github.com/jake-c19/FM27-Yazcord/releases/latest)
 
@@ -75,7 +75,7 @@ The installer backs up your old files before it changes anything. To go back, op
 - **Scoreboard position and size:** move or resize Yazcord's scoreboard and the shouts bar during a match
 - **Short club names:** type your own for Yazcord's scoreboards in `Yazcord Short Names.txt`, in `BepInEx\plugins\Yazcord.Skin`
 
-`START HERE.txt` in the download has the full list, including how to turn features off.
+`CHANGELOG.txt` in the download has the full list. `HOW TO INSTALL.txt` has the install steps and how to turn features off.
 
 ## Shortcuts
 
