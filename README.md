@@ -1,6 +1,6 @@
 # Yazcord for Football Manager 27
 
-A full skin for FM27 with rebuilt pages, 22 colour themes and its own set of plugins. One download works for both 1440p and 1080p screens.
+A full skin for FM27 with rebuilt pages, 22 colour themes, a theme maker and its own set of plugins. One download works for both 1440p and 1080p screens.
 
 ### [⬇ Download the latest version](https://github.com/jake-c19/FM27-Yazcord/releases/latest)
 
@@ -50,6 +50,11 @@ The installer backs up your old files before it changes anything. To go back, op
 - FM's own hub pages are still there, in the same bar
 
 **Rebuilt pages**
+- **Portal:** three columns of tiles in the middle that you can move and resize
+- **Staff:** a Staff Overview, and new pages for scouts (with a map of the nations they know), coaches and medical staff
+- **Contract talks:** the offer, your budgets and a wage line of your squad on one page
+- **Squad Planner:** this season and the next two, by position and by contract
+- **Player career:** every season with its numbers by competition, and charts
 - **Club overview:** facts, kits, facilities, people, honours and records on one page, with a timeline of past seasons. Hover over a season to see how far the club got in each cup.
 - **Recruitment:** scout reports, shortlists, agent offers, budgets and contracts on one page
 - **Scouting Knowledge:** a full-page world map of what your club knows, with your scouts beside it
@@ -68,6 +73,8 @@ The installer backs up your old files before it changes anything. To go back, op
 - Roles for positions a player can't play yet, with the attributes they need
 
 **Tools**
+- **Theme maker:** create your own theme in the game, and share it with a code
+- **Five backgrounds** for every theme, from dark to bright
 - **Loan Manager:** send lots of players out on loan at once, with a suggested club for each. It needs FM's in-game editor. Loans go through straight away, so save first.
 - **Music player:** the song from Spotify, Apple Music or another music app on your PC, on the top bar while it plays. It needs no login, and you can turn it off in Preferences > Yazcord.
 - **Your own top bar:** right-click it to move the music player, next match and holiday buttons, or take them off
@@ -94,7 +101,9 @@ The scoreboard shortcuts work during a match, on Yazcord's own scoreboards.
 
 ## Themes
 
-Amethyst, Black and White, Champagne, Crimson Derby, Ember, Floodlight, Forest Green, Glacier Mint, Gunmetal, Harbour, Indigo Dusk, Midnight Navy, Mulberry, Original, Oxblood Steel, Pine and Gold, Rose Gold, Terrace Lime, Warm Copper
+Amethyst, Black and White, Champagne, Claret and Sky, Crimson Derby, Ember, Floodlight, Forest Green, Glacier Mint, Gunmetal, Harbour, Indigo Dusk, Midnight Navy, Mulberry, Original, Oxblood Steel, Pine and Gold, Rose Gold, Showtime, South Beach, Terrace Lime, Warm Copper
+
+Or make your own: press `Ctrl+Shift+T`, then **Create a Theme**.
 
 ## Good to know
 
